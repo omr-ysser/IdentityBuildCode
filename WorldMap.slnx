@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WorldMap.Api/WorldMap.Api.csproj" />
+  <Project Path="WorldMap.Application/WorldMap.Application.csproj" Id="3ed7d221-eaab-4cd3-9d68-a078d63feb1c" />
+  <Project Path="WorldMap.Domain/WorldMap.Domain.csproj" Id="61e77a9e-884e-4e81-b426-944bb33625bc" />
+  <Project Path="WorldMap.Infrastructure/WorldMap.Infrastructure.csproj" Id="2b2726ab-ca5d-439c-b3c1-12c83bd07626" />
+</Solution>
